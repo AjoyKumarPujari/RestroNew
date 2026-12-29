@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REEVORA — Wood-Fired Coastal Kitchen</title>
+  <meta name="description"
+    content="REEVORA is a wood-fired coastal kitchen in San Francisco celebrating white-oak hearth cooking, Pacific seafood, and low-intervention wines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Reevora Home">
+        <span class="brand-name">REEVORA</span>
+        <span class="brand-sub">Coastal Kitchen</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#menu">Menu</a>
+        <a href="#signature">Signatures</a>
+        <a href="#cellar">Cellar &amp; Bar</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-outline-light btn-sm" type="button" data-open-reserve>Reserve a Table</button>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+          aria-controls="mobile-drawer" id="menu-toggle">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Mobile menu">
+      <div class="drawer-top">
+        <span class="brand-name dark">REEVORA</span>
+        <button class="icon-close" type="button" aria-label="Close navigation menu" data-close-drawer>&times;</button>
+      </div>
+      <nav class="drawer-nav" aria-label="Mobile navigation">
+        <a href="#philosophy" data-close-drawer>Philosophy</a>
+        <a href="#menu" data-close-drawer>Seasonal Menu</a>
+        <a href="#signature" data-close-drawer>Signature Plates</a>
+        <a href="#cellar" data-close-drawer>Cellar &amp; Bar</a>
+        <a href="#reservations" data-close-drawer>Private Dining</a>
+        <a href="#visit" data-close-drawer>Visit &amp; Hours</a>
+      </nav>
+      <div class="drawer-footer">
+        <button class="btn btn-primary full-width" type="button" data-open-reserve data-close-drawer>Reserve a
+          Table</button>
+        <p class="drawer-meta">428 Valencia Street · San Francisco<br />Wed–Sun · 5:30 PM – 10:30 PM</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero-media">
+        <img src="assets/hero.jpg"
+          alt="Candlelit coastal dinner table with charred sourdough, heirloom tomatoes, olive oil, and amber wine glasses at Reevora"
+          class="hero-img" />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow-light">
+          <span class="status-dot" aria-hidden="true"></span>
+          San Francisco · Est. 2019 · Open Tonight until 10:30 PM
+        </p>
+        <h1 class="hero-title">Fire, Tide &amp; the <em>Quiet</em> Table.</h1>
+        <p class="hero-subtitle">
+          A neighborhood wood-fired kitchen honoring Northern California coastlines,
+          dry-farmed orchard produce, and the slow ritual of white-oak embers.
+        </p>
+        <div class="hero-cta-row">
+          <button class="btn btn-light" type="button" data-open-reserve>Reserve a Table</button>
+          <a href="#menu" class="btn btn-ghost-light">Explore Autumn Menu</a>
+        </div>
+      </div>
+
+      <a href="#accolades" class="scroll-cue" aria-label="Scroll down">
+        <span class="scroll-line" aria-hidden="true"></span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- Editorial Accolades Bar -->
+    <section class="accolades" id="accolades" aria-label="Press and recognition">
+      <div class="container accolades-inner">
+        <div class="accolade-item">
+          <span class="accolade-title">Michelin Guide</span>
+          <span class="accolade-detail">Selected Restaurant · 2024–2026</span>
+        </div>
+        <span class="accolade-sep" aria-hidden="true"></span>
+        <div class="accolade-item">
+          <span class="accolade-title">James Beard Foundation</span>
+          <span class="accolade-detail">Best Chef: California Semifinalist</span>
+        </div>
+        <span class="accolade-sep" aria-hidden="true"></span>
+        <div class="accolade-item">
+          <span class="accolade-title">SF Chronicle</span>
+          <span class="accolade-detail">Top 100 Restaurants</span>
+        </div>
+        <span class="accolade-sep" aria-hidden="true"></span>
+        <div class="accolade-item">
+          <span class="accolade-title">Wine Spectator</span>
+          <span class="accolade-detail">Best Award of Excellence</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Food Showcase Marquee (Left to Right) -->
+    <section class="food-marquee-section" id="dishes-showcase" aria-label="Featured seasonal dishes">
+      <div class="container food-marquee-head reveal">
+        <div>
+          <p class="eyebrow">Tonight from the Hearth</p>
+          <h2 class="marquee-title">Freshly plated, passing <em>daily</em></h2>
+        </div>
+        <button class="marquee-toggle" id="marquee-toggle" type="button" aria-pressed="false">
+          <span class="marquee-toggle-dot" aria-hidden="true"></span>
+          <span class="marquee-toggle-label">Pause Motion</span>
+        </button>
+      </div>
+
+      <div class="food-marquee-viewport">
+        <div class="food-marquee-track" id="food-marquee-track">
+          <!-- Set 1 -->
+          <div class="food-marquee-group">
+            <article class="marquee-card" data-lightbox-trigger data-img="assets/dish-crudo.jpg"
+              data-title="Pacific Yellowtail Crudo" data-price="$24"
+              data-desc="Sliced line-caught yellowtail dressed with blood orange segments, cold-pressed Arbequina olive oil, fennel pollen, green herb oil, and flaky sea salt.">
+              <div class="marquee-card-media">
+                <img src="assets/dish-crudo.jpg" alt="Pacific Yellowtail Crudo with blood orange and herb oil" />
+                <span class="dish-tag">Raw Bar</span>
+              </div>
+              <div class="marquee-card-body">
+                <div class="marquee-card-top">
+                  <h3>Pacific Yellowtail Crudo</h3>
+                  <span class="price">$24</span>
+                </div>
+                <p>Blood orange segments, cold-pressed Arbequina olive oil, fennel pollen &amp; Maldon sea salt.</p>
+              </div>
+            </article>
+
+            <article class="marquee-card" data-lightbox-trigger data-img="assets/dish-sourdough.jpg"
+              data-title="Warm Hearth Sourdough" data-price="$11"
+              data-desc="48-hour naturally leavened country flatbread blistered directly over glowing white-oak coals, served with whipped cultured butter and charred rosemary salt.">
+              <div class="marquee-card-media">
+                <img src="assets/dish-sourdough.jpg"
+                  alt="Blistered warm hearth sourdough flatbread on a wooden board" />
+                <span class="dish-tag">Hearth Bread</span>
+              </div>
+              <div class="marquee-card-body">
+                <div class="marquee-card-top">
+                  <h3>Warm Hearth Sourdough</h3>
+                  <span class="price">$11</span>
+                </div>
+                <p>48-hour wild-fermented flatbread blistered over white oak, whipped cultured butter &amp; rosemary
+                  salt.</p>
+              </div>
+            </article>
+
+            <article class="marquee-card" data-lightbox-trigger data-img="assets/dish-octopus.jpg"
+              data-title="Charred Mediterranean Octopus" data-price="$31"
+              data-desc="Slowly braised and finished directly over white-oak embers. Served atop silky corona bean purée with crispy capers, charred Meyer lemon, and saffron oil.">
+              <div class="marquee-card-media">
+                <img src="assets/dish-octopus.jpg"
+                  alt="Charred Mediterranean octopus on corona bean purée with capers and saffron oil" />
+                <span class="dish-tag">Wood-Fired</span>
+              </div>
+              <div class="marquee-card-body">
+                <div class="marquee-card-top">
+                  <h3>Charred Mediterranean Octopus</h3>
+                  <span class="price">$31</span>
+                </div>
+                <p>Silky corona bean purée, crispy fried capers, saffron oil sheen &amp; charred Meyer lemon.</p>
+              </div>
+            </article>
+
+            <article class="marquee-card" data-lightbox-trigger data-img="assets/dish-tomatoes.jpg"
+              data-title="Dry-Farmed Heirloom Tomatoes" data-price="$19"
+              data-desc="Coastal Early Girl and heirloom tomatoes sliced to order, finished with estate extra virgin olive oil, fresh basil leaves, cracked black pepper, and flaky sea salt.">
+              <div class="marquee-card-media">
+                <img src="assets/dish-tomatoes.jpg"
+                  alt="Sliced colorful heirloom tomatoes in golden olive oil on handmade ceramic plate" />
+                <span class="dish-tag">Seasonal</span>
+              </div>
+              <div class="marquee-card-body">
+                <div class="marquee-card-top">
+                  <h3>Dry-Farmed Heirloom Tomatoes</h3>
+                  <span class="price">$19</span>
+                </div>
+                <p>Sweet coastal tomatoes, estate olive oil, sweet basil, cracked pepper &amp; sea salt.</p>
+              </div>
+            </article>
+
+            <article class="marquee-card" data-lightbox-trigger data-img="assets/dish-pasta.jpg"
+              data-title="Saffron Lobster Tagliolini" data-price="$42"
+              data-desc="Hand-rolled bronze-cut saffron egg pasta folded with butter-poached lobster medallions, Meyer lemon zest, cultured butter emulsion, and shaved Sardinian bottarga.">
+              <div class="marquee-card-media">
+                <img src="assets/dish-pasta.jpg"
+                  alt="Handmade saffron tagliolini pasta with butter-poached lobster and shaved bottarga" />
+                <span class="dish-tag">Handmade Pasta</span>
+              </div>
+              <div class="marquee-card-body">
+                <div class="marquee-card-top">
+                  <h3>Saffron Lobster Tagliolini</h3>
+                  <span class="price">$42</span>
+                </div>
+                <p>Butter-poached lobster medallions, bronze-cut saffron ribbons, lemon zest &amp; bottarga.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Set 2 (Seamless Loop Duplicate) -->
+          <div class="food-marquee-group" aria-hidden="true">
+            <article class="marquee-card" data-lightbox-trigger data-img="assets/dish-crudo.jpg"
+              data-title="Pacific Yellowtail Crudo" data-price="$24"
+              data-desc="Sliced line-caught yellowtail dressed with blood orange segments, cold-pressed Arbequina olive oil, fennel pollen, green herb oil, and flaky sea salt.">
+              <div class="marquee-card-media">
+                <img src="assets/dish-crudo.jpg" alt="" />
+                <span class="dish-tag">Raw Bar</span>
+              </div>
+              <div class="marquee-card-body">
+                <div class="marquee-card-top">
+                  <h3>Pacific Yellowtail Crudo</h3>
+                  <span class="price">$24</span>
+                </div>
+                <p>Blood orange segments, cold-pressed Arbequina olive oil, fennel pollen &amp; Maldon sea salt.</p>
+              </div>
+            </article>
+
+            <article class="marquee-card" data-lightbox-trigger data-img="assets/dish-sourdough.jpg"
+              data-title="Warm Hearth Sourdough" data-price="$11"
+              data-desc="48-hour naturally leavened country flatbread blistered directly over glowing white-oak coals, served with whipped cultured butter and charred rosemary salt.">
+              <div class="marquee-card-media">
+                <img src="assets/dish-sourdough.jpg" alt="" />
+                <span class="dish-tag">Hearth Bread</span>
+              </div>
+              <div class="marquee-card-body">
+                <div class="marquee-card-top">
+                  <h3>Warm Hearth Sourdough</h3>
+                  <span class="price">$11</span>
+                </div>
+                <p>48-hour wild-fermented flatbread blistered over white oak, whipped cultured butter &amp; rosemary
+                  salt.</p>
+              </div>
+            </article>
+
+            <article class="marquee-card" data-lightbox-trigger data-img="assets/dish-octopus.jpg"
+              data-title="Charred Mediterranean Octopus" data-price="$31"
+              data-desc="Slowly braised and finished directly over white-oak embers. Served atop silky corona bean purée with crispy capers, charred Meyer lemon, and saffron oil.">
+              <div class="marquee-card-media">
+                <img src="assets/dish-octopus.jpg" alt="" />
+                <span class="dish-tag">Wood-Fired</span>
+              </div>
+              <div class="marquee-card-body">
+                <div class="marquee-card-top">
+                  <h3>Charred Mediterranean Octopus</h3>
+                  <span class="price">$31</span>
+                </div>
+                <p>Silky corona bean purée, crispy fried capers, saffron oil sheen &amp; charred Meyer lemon.</p>
+              </div>
+            </article>
+
+            <article class="marquee-card" data-lightbox-trigger data-img="assets/dish-tomatoes.jpg"
+              data-title="Dry-Farmed Heirloom Tomatoes" data-price="$19"
+              data-desc="Coastal Early Girl and heirloom tomatoes sliced to order, finished with estate extra virgin olive oil, fresh basil leaves, cracked black pepper, and flaky sea salt.">
+              <div class="marquee-card-media">
+                <img src="assets/dish-tomatoes.jpg" alt="" />
+                <span class="dish-tag">Seasonal</span>
+              </div>
+              <div class="marquee-card-body">
+                <div class="marquee-card-top">
+                  <h3>Dry-Farmed Heirloom Tomatoes</h3>
+                  <span class="price">$19</span>
+                </div>
+                <p>Sweet coastal tomatoes, estate olive oil, sweet basil, cracked pepper &amp; sea salt.</p>
+              </div>
+            </article>
+
+            <article class="marquee-card" data-lightbox-trigger data-img="assets/dish-pasta.jpg"
+              data-title="Saffron Lobster Tagliolini" data-price="$42"
+              data-desc="Hand-rolled bronze-cut saffron egg pasta folded with butter-poached lobster medallions, Meyer lemon zest, cultured butter emulsion, and shaved Sardinian bottarga.">
+              <div class="marquee-card-media">
+                <img src="assets/dish-pasta.jpg" alt="" />
+                <span class="dish-tag">Handmade Pasta</span>
+              </div>
+              <div class="marquee-card-body">
+                <div class="marquee-card-top">
+                  <h3>Saffron Lobster Tagliolini</h3>
+                  <span class="price">$42</span>
+                </div>
+                <p>Butter-poached lobster medallions, bronze-cut saffron ribbons, lemon zest &amp; bottarga.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy / Hearth Section -->
+    <section class="section philosophy" id="philosophy">
+      <div class="container philosophy-grid">
+        <div class="philosophy-media reveal">
+          <div class="provenance-card" aria-label="Kitchen sourcing ledger">
+            <div class="provenance-header">
+              <span>01 — Evening Sourcing Ledger</span>
+              <span>Harvest Week · Autumn</span>
+            </div>
+            <dl class="provenance-list">
+              <div class="provenance-row">
+                <dt>
+                  <span class="prov-index">I.</span>
+                  <span class="prov-title">The Hearth</span>
+                </dt>
+                <dd>Seasoned California white oak, air-dried 18 months in Sonoma County. Fired daily at 1:00 PM.</dd>
+              </div>
+              <div class="provenance-row">
+                <dt>
+                  <span class="prov-index">II.</span>
+                  <span class="prov-title">The Tide</span>
+                </dt>
+                <dd>Line-caught Pacific yellowtail, Manila clams, and Dungeness crab landed each morning at Pillar Point
+                  Harbor.</dd>
+              </div>
+              <div class="provenance-row">
+                <dt>
+                  <span class="prov-index">III.</span>
+                  <span class="prov-title">The Orchard</span>
+                </dt>
+                <dd>Dry-farmed Early Girl tomatoes, black Mission figs, and Meyer lemons from family plots within sixty
+                  miles.</dd>
+              </div>
+              <div class="provenance-row">
+                <dt>
+                  <span class="prov-index">IV.</span>
+                  <span class="prov-title">The Mill</span>
+                </dt>
+                <dd>Stone-milled heirloom Red Fife and semolina flour fermented for forty-eight hours with our wild
+                  house starter.</dd>
+              </div>
+            </dl>
+            <blockquote class="provenance-quote">
+              “When the ingredients are honest, fire and salt are nearly enough.”
+              <cite>— Clara Morales, Chef &amp; Partner</cite>
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="philosophy-copy reveal">
+          <p class="eyebrow">Our Philosophy</p>
+          <h2 class="section-title">Cooked slowly over oak, guided by what arrives at dawn.</h2>
+          <p class="lead">
+            Every morning begins with fishermen unloading line-caught Pacific catch at Pillar Point and crates of
+            dry-farmed tomatoes, fennel, and figs from farms within sixty miles.
+          </p>
+          <p class="body-muted">
+            Our kitchen centers around a hand-built clay hearth stoked solely with seasoned California white oak. There
+            is no rush here: sourdough ferments for forty-eight hours, citrus oils press cold each week, and every plate
+            is finished simply—smoke, salt, acid, and the generosity of the table.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">White-oak hearth cooking</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">48 hr</span>
+              <span class="stat-label">Wild sourdough fermentation</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">140+</span>
+              <span class="stat-label">Low-intervention cellar bottles</span>
+            </div>
+          </div>
+
+          <a href="#reservations" class="text-link">Discover our Chef’s Hearth Counter →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Plates Photography Grid -->
+    <section class="section signature-section" id="signature">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">From the Pass</p>
+            <h2 class="section-title">Signature Plates</h2>
+          </div>
+          <p class="section-aside">
+            A glimpse at the dishes our regulars return for each season. Select any photograph to view details.
+          </p>
+        </div>
+
+        <div class="signature-grid">
+          <article class="dish-card reveal" data-lightbox-trigger data-img="assets/dish-crudo.jpg"
+            data-title="Pacific Yellowtail Crudo" data-price="$24"
+            data-desc="Sliced line-caught yellowtail dressed with blood orange segments, cold-pressed Arbequina olive oil, fennel pollen, green herb oil, and Maldon sea salt.">
+            <div class="dish-card-media">
+              <img src="assets/dish-crudo.jpg"
+                alt="Pacific Yellowtail Crudo with blood orange, fennel pollen, and herb oil on speckled ceramic plate"
+                loading="lazy" />
+              <span class="dish-tag">Raw Bar</span>
+            </div>
+            <div class="dish-card-body">
+              <div class="dish-card-top">
+                <h3>Pacific Yellowtail Crudo</h3>
+                <span class="price">$24</span>
+              </div>
+              <p>Blood orange, fennel pollen, herb oil, flaky sea salt</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal dish-card-offset" data-lightbox-trigger data-img="assets/dish-octopus.jpg"
+            data-title="Charred Mediterranean Octopus" data-price="$31"
+            data-desc="Slowly braised and finished directly over glowing white-oak coals. Served atop silky corona bean purée with crisp capers, charred Meyer lemon, and saffron oil.">
+            <div class="dish-card-media">
+              <img src="assets/dish-octopus.jpg"
+                alt="Charred Mediterranean octopus over creamy white bean purée with crispy capers and saffron oil"
+                loading="lazy" />
+              <span class="dish-tag">Wood-Fired</span>
+            </div>
+            <div class="dish-card-body">
+              <div class="dish-card-top">
+                <h3>Charred Mediterranean Octopus</h3>
+                <span class="price">$31</span>
+              </div>
+              <p>Corona bean purée, crispy capers, saffron oil, charred lemon</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-lightbox-trigger data-img="assets/dish-pasta.jpg"
+            data-title="Saffron Lobster Tagliolini" data-price="$42"
+            data-desc="Hand-rolled bronze-cut saffron egg pasta folded with butter-poached Maine lobster medallions, lemon zest, cultured butter emulsion, and shaved Sardinian bottarga.">
+            <div class="dish-card-media">
+              <img src="assets/dish-pasta.jpg"
+                alt="Handmade saffron tagliolini pasta with butter-poached lobster, lemon zest, and shaved bottarga"
+                loading="lazy" />
+              <span class="dish-tag">Handmade Pasta</span>
+            </div>
+            <div class="dish-card-body">
+              <div class="dish-card-top">
+                <h3>Saffron Lobster Tagliolini</h3>
+                <span class="price">$42</span>
+              </div>
+              <p>Butter-poached lobster, Meyer lemon zest, shaved bottarga</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Seasonal Menu -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="menu-header reveal">
+          <p class="eyebrow">Autumn Dinner Service</p>
+          <h2 class="section-title">The Seasonal Menu</h2>
+          <p class="menu-subtitle">Updated daily with the tides and harvest. Please inform your server of any allergies.
+          </p>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="menu-controls reveal">
+          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button class="tab-btn active" role="tab" aria-selected="true" data-category="all">All Courses</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-category="crudo">Raw &amp; Starters</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-category="pasta">Handmade Pasta</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-category="hearth">From the Hearth</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-category="dessert">Dolci &amp; Cheese</button>
+          </div>
+
+          <div class="diet-filters" aria-label="Dietary filters">
+            <button class="filter-chip active" type="button" data-diet="all">All</button>
+            <button class="filter-chip" type="button" data-diet="signature">Chef’s Pick</button>
+            <button class="filter-chip" type="button" data-diet="v">Vegetarian</button>
+            <button class="filter-chip" type="button" data-diet="gf">Gluten-Free</button>
+          </div>
+        </div>
+
+        <!-- Rendered by script.js -->
+        <div class="menu-grid" id="menu-grid" role="tabpanel" aria-live="polite"></div>
+
+        <!-- Tasting Menu Callout -->
+        <div class="tasting-banner reveal">
+          <div class="tasting-copy">
+            <p class="eyebrow eyebrow-accent">Chef’s Tasting Experience</p>
+            <h3>Five Courses for the Table</h3>
+            <p>
+              Let Chef Clara Morales guide your evening with a nightly procession of hearth breads, crudo, handmade
+              pasta, whole roasted catch, and seasonal dolci. Available for the entire table.
+            </p>
+          </div>
+          <div class="tasting-meta">
+            <div class="tasting-price">
+              <span class="amount">$125</span>
+              <span class="unit">per guest</span>
+            </div>
+            <p class="pairing-note">Optional coastal wine pairing · +$75</p>
+            <button class="btn btn-primary btn-sm" type="button" data-open-reserve
+              data-seating="Chef's Hearth Counter">Book Tasting Table</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cellar & Dining Room (Dark Contrast Section) -->
+    <section class="section cellar-section" id="cellar">
+      <div class="container cellar-grid">
+        <div class="cellar-content reveal">
+          <p class="eyebrow eyebrow-light-muted">The Dining Room &amp; Cellar</p>
+          <h2 class="section-title light">Coastal aperitifs, old-world minerality, warm candlelight.</h2>
+          <p class="cellar-lead">
+            Our travertine bar opens nightly at 5:00 PM for walk-ins. Enjoy grower Champagne, volcanic island whites,
+            and botanical cocktails infused with charred herbs from the hearth.
+          </p>
+
+          <div class="drink-list">
+            <div class="drink-row">
+              <div>
+                <h4>Reevora Negroni</h4>
+                <p>Gin, fig-leaf vermouth, bitter aperitivo, smoked orange peel</p>
+              </div>
+              <span class="price">$19</span>
+            </div>
+            <div class="drink-row">
+              <div>
+                <h4>Saffron Vespers</h4>
+                <p>Coastal dry gin, saffron-steeped Lillet, preserved lemon twist</p>
+              </div>
+              <span class="price">$21</span>
+            </div>
+            <div class="drink-row">
+              <div>
+                <h4>Etna Bianco Flight</h4>
+                <p>Three 2 oz pours highlighting volcanic Sicilian Carricante</p>
+              </div>
+              <span class="price">$38</span>
+            </div>
+            <div class="drink-row">
+              <div>
+                <h4>Bergamot Spritz <span class="badge-na">Zero-Proof</span></h4>
+                <p>Cold-pressed bergamot, rosemary verjus, sparkling mineral water</p>
+              </div>
+              <span class="price">$14</span>
+            </div>
+          </div>
+
+          <button class="btn btn-outline-light" type="button" data-open-reserve data-seating="Main Dining Room">Join Us
+            for Aperitivo</button>
+        </div>
+
+        <div class="cellar-media reveal">
+          <figure class="framed-photo dark">
+            <img src="assets/dining-room.jpg"
+              alt="Warm limewash dining room of Reevora at dusk with travertine wine bar, walnut tables, and glowing taper candles"
+              loading="lazy" />
+            <figcaption class="photo-caption light">
+              <span>428 Valencia Street</span>
+              <span>46 seats · Travertine bar · Heated courtyard</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Press Quotes -->
+    <section class="section quotes-section" aria-label="Press quotes">
+      <div class="container quotes-inner reveal">
+        <p class="eyebrow">Words on the Table</p>
+        <div class="quote-stage" id="quote-stage">
+          <blockquote class="quote-text" id="quote-text">
+            “A masterclass in restraint. The charred octopus alone deserves a standing reservation, yet it is the quiet
+            warmth of the room that lingers longest.”
+          </blockquote>
+          <cite class="quote-source" id="quote-source">The New York Times · Restaurant Review</cite>
+        </div>
+        <div class="quote-controls" role="tablist" aria-label="Select press quote">
+          <button class="quote-dot active" type="button" role="tab" aria-selected="true"
+            aria-label="Quote 1: The New York Times" data-quote-idx="0"></button>
+          <button class="quote-dot" type="button" role="tab" aria-selected="false" aria-label="Quote 2: Bon Appétit"
+            data-quote-idx="1"></button>
+          <button class="quote-dot" type="button" role="tab" aria-selected="false" aria-label="Quote 3: Eater SF"
+            data-quote-idx="2"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inline Reservations & Private Dining -->
+    <section class="section reserve-section" id="reservations">
+      <div class="container reserve-grid">
+        <div class="reserve-info reveal">
+          <p class="eyebrow">Reservations &amp; Private Dining</p>
+          <h2 class="section-title">Gather around our table.</h2>
+          <p class="body-muted">
+            Reservations open thirty days in advance at 10:00 AM Pacific. We hold ten seats at the travertine bar
+            nightly for walk-in guests.
+          </p>
+
+          <div class="seating-notes">
+            <div class="seating-note">
+              <h4>Chef’s Hearth Counter</h4>
+              <p>6 intimate seats directly facing the wood-fired oven. Five-course tasting menu nightly.</p>
+            </div>
+            <div class="seating-note">
+              <h4>The Olive Courtyard</h4>
+              <p>Heated open-air terrace beneath strung lanterns and century-old olive trees.</p>
+            </div>
+            <div class="seating-note">
+              <h4>Private Salons</h4>
+              <p>Host 10 to 24 guests in our plaster-walled wine vault. Email <a
+                  href="mailto:events@reevora.com">events@reevora.com</a>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reserve-card reveal">
+          <form id="inline-reserve-form" class="reserve-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="inline-date">Date</label>
+                <input type="date" id="inline-date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="inline-guests">Guests</label>
+                <select id="inline-guests" name="guests" required>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8">8 Guests (Large Table)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inline-seating">Seating Preference</label>
+              <select id="inline-seating" name="seating">
+                <option value="Main Dining Room">Main Dining Room</option>
+                <option value="Chef's Hearth Counter">Chef's Hearth Counter (Tasting Menu)</option>
+                <option value="Olive Courtyard">Olive Courtyard (Heated)</option>
+                <option value="Travertine Wine Bar">Travertine Wine Bar</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <span class="field-label">Select Time</span>
+              <div class="time-slots" data-slot-group="inline">
+                <button type="button" class="slot-btn" data-time="5:30 PM">5:30 PM</button>
+                <button type="button" class="slot-btn" data-time="6:15 PM">6:15 PM</button>
+                <button type="button" class="slot-btn active" data-time="7:00 PM">7:00 PM</button>
+                <button type="button" class="slot-btn" data-time="7:45 PM">7:45 PM</button>
+                <button type="button" class="slot-btn" data-time="8:30 PM">8:30 PM</button>
+                <button type="button" class="slot-btn" data-time="9:15 PM">9:15 PM</button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="inline-name">Full Name</label>
+                <input type="text" id="inline-name" name="name" placeholder="Elena Vance" required />
+              </div>
+              <div class="form-group">
+                <label for="inline-email">Email</label>
+                <input type="email" id="inline-email" name="email" placeholder="elena@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inline-notes">Allergies or Occasion <span class="optional">(optional)</span></label>
+              <input type="text" id="inline-notes" name="notes"
+                placeholder="Anniversary, shellfish allergy, high chair..." />
+            </div>
+
+            <p class="form-error" role="alert" hidden></p>
+            <button type="submit" class="btn btn-primary full-width">Confirm Reservation Request</button>
+          </form>
+
+          <div class="booking-confirmation" hidden aria-live="polite">
+            <div class="confirm-icon" aria-hidden="true">✓</div>
+            <h3>Table Held at Reevora</h3>
+            <p class="confirm-summary"></p>
+            <p class="confirm-sub">A confirmation note has been prepared for your email. We look forward to welcoming
+              you.</p>
+            <button type="button" class="btn btn-outline-dark btn-sm" data-reset-form>Make Another Reservation</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Visit & Footer -->
+  <footer class="site-footer" id="visit">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <div class="brand-mark footer-brand">
+            <span class="brand-name dark">REEVORA</span>
+            <span class="brand-sub dark">Wood-Fired Coastal Kitchen</span>
+          </div>
+          <p class="footer-desc">
+            Seasonal coastal cooking over seasoned California white oak, paired with thoughtful, low-intervention wines.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <address>
+            428 Valencia Street<br />
+            San Francisco, CA 94103<br />
+            <a href="tel:+14155550194">(415) 555-0194</a><br />
+            <a href="mailto:hello@reevora.com">hello@reevora.com</a>
+          </address>
+          <p class="footer-transit">16th St. Mission BART · Valet Thu–Sun</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <dl class="hours-list">
+            <div>
+              <dt>Wed – Thu</dt>
+              <dd>5:30 PM – 10:00 PM</dd>
+            </div>
+            <div>
+              <dt>Fri – Sun</dt>
+              <dd>5:30 PM – 10:30 PM</dd>
+            </div>
+            <div>
+              <dt>Wine Bar</dt>
+              <dd>Opens nightly at 5:00 PM</dd>
+            </div>
+            <div>
+              <dt>Mon – Tue</dt>
+              <dd>Closed</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="footer-col">
+          <h4>Seasonal Notes</h4>
+          <p class="footer-newsletter-desc">Occasional dispatches on new menus, cellar releases, and guest winemaker
+            dinners.</p>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" placeholder="your@email.com" required />
+            <button type="submit" aria-label="Subscribe">→</button>
+          </form>
+          <p class="newsletter-msg" id="newsletter-msg" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Reevora Hospitality Group. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#menu">Menus</a>
+          <a href="#reservations">Private Dining</a>
+          <a href="mailto:careers@reevora.com">Careers</a>
+          <a href="mailto:giftcards@reevora.com">Gift Cards</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reservation Modal -->
+  <div class="modal-overlay" id="reserve-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Instant Request</p>
+          <h3 id="modal-title">Reserve a Table</h3>
+        </div>
+        <button class="icon-close" type="button" aria-label="Close reservation modal" data-close-modal>&times;</button>
+      </div>
+
+      <form id="modal-reserve-form" class="reserve-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="modal-date">Date</label>
+            <input type="date" id="modal-date" name="date" required />
+          </div>
+          <div class="form-group">
+            <label for="modal-guests">Guests</label>
+            <select id="modal-guests" name="guests">
+              <option value="2" selected>2 Guests</option>
+              <option value="1">1 Guest</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="8">8 Guests</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="modal-seating">Seating Area</label>
+          <select id="modal-seating" name="seating">
+            <option value="Main Dining Room">Main Dining Room</option>
+            <option value="Chef's Hearth Counter">Chef's Hearth Counter</option>
+            <option value="Olive Courtyard">Olive Courtyard</option>
+            <option value="Travertine Wine Bar">Travertine Wine Bar</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <span class="field-label">Available Times</span>
+          <div class="time-slots" data-slot-group="modal">
+            <button type="button" class="slot-btn" data-time="5:30 PM">5:30 PM</button>
+            <button type="button" class="slot-btn" data-time="6:15 PM">6:15 PM</button>
+            <button type="button" class="slot-btn active" data-time="7:00 PM">7:00 PM</button>
+            <button type="button" class="slot-btn" data-time="7:45 PM">7:45 PM</button>
+            <button type="button" class="slot-btn" data-time="8:30 PM">8:30 PM</button>
+            <button type="button" class="slot-btn" data-time="9:15 PM">9:15 PM</button>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="modal-name">Full Name</label>
+            <input type="text" id="modal-name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="modal-email">Email</label>
+            <input type="email" id="modal-email" name="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+
+        <p class="form-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn-primary full-width">Hold My Table</button>
+      </form>
+
+      <div class="booking-confirmation" hidden aria-live="polite">
+        <div class="confirm-icon" aria-hidden="true">✓</div>
+        <h3>Table Held at Reevora</h3>
+        <p class="confirm-summary"></p>
+        <p class="confirm-sub">This is a demo reservation preview—no card was charged.</p>
+        <button type="button" class="btn btn-outline-dark btn-sm" data-close-modal>Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dish Lightbox -->
+  <div class="lightbox" id="dish-lightbox" aria-hidden="true">
+    <div class="modal-backdrop" data-close-lightbox></div>
+    <div class="lightbox-content" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <button class="icon-close lightbox-close" type="button" aria-label="Close dish preview"
+        data-close-lightbox>&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <div class="lightbox-head">
+          <h3 id="lightbox-title"></h3>
+          <span id="lightbox-price" class="price"></span>
+        </div>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
